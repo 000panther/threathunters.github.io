@@ -41,7 +41,7 @@ Logs produced by the Linux Audit subsystem and _auditd(8)_ contain information t
 
 _LAUREL_ solves these problems by consuming audit events, parsing and transforming them into more data and writing them out as a JSON-based log format, while keeping all information intact that was part of the original audit log. It does not replace auditd as the consumer of audit messages from the kernel. Instead, it uses the audisp ("audit dispatch") interface to receive messages via _auditd(8)_. Therefore, it can peacefully coexist with other consumers of audit events (e.g. some EDR products).
 
-Refer to [JSON-based log format](https://github.com/threathunters-io/laurel/blob/master/man/laurel-about.7.md#output-format) for a description of the log format. We developed this tool because we were not content with feature sets and performance characteristics of existing projects and products. Please refer to ![Performance](https://raw.githubusercontent.com/threathunters-io/laurel/master/performance.svg "Figure 1: Performance") for details.
+Refer to [JSON-based log format](https://github.com/threathunters-io/laurel/blob/master/man/laurel-about.7.md#output-format) for a description of the log format. We developed this tool because we were not content with feature sets and performance characteristics of existing projects and products. Please refer to [Performance](https://github.com/threathunters-io/laurel/blob/master/performance.svg "Figure 1: Performance") for details.
 
 ### LAUREL Performance
 While LAUREL was written with performance in mind, running it on busy systems with audit rule sets that actually produce log entries does incur some CPU overhead.
